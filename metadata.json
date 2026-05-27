@@ -1,0 +1,6 @@
+{
+  "name": "Guinness Nigeria PLC",
+  "description": "Premium, world-class, conversion-focused corporate website and digital experience for Guinness Nigeria PLC, showcasing beverage brands, investor dashboards, career openings, and sustainability narratives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
